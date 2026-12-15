@@ -1,0 +1,46 @@
+{
+ "MDD_GROSOR": {
+  "partial_rho": 0.4393532444137908,
+  "p_variogram_MDDresid": 0.009299070092990702,
+  "p_variogram_indexresid": 9.999000099990002e-05,
+  "p_spin_indexresid": 0.010298970102989701,
+  "p_spin_original": 0.0105989401059894,
+  "q_variogram_MDDresid": 0.037196280371962806,
+  "q_variogram_indexresid": 0.00039996000399960006,
+  "q_spin_indexresid": 0.033596640335966405,
+  "q_spin_original": 0.037396260373962605
+ },
+ "MDDREC_GROSOR": {
+  "partial_rho": 0.36084123626655723,
+  "p_variogram_MDDresid": 0.04129587041295871,
+  "p_variogram_indexresid": 0.0006999300069993001,
+  "p_spin_indexresid": 0.016798320167983202,
+  "p_spin_original": 0.018698130186981302,
+  "q_variogram_MDDresid": 0.08259174082591741,
+  "q_variogram_indexresid": 0.0013998600139986002,
+  "q_spin_indexresid": 0.033596640335966405,
+  "q_spin_original": 0.037396260373962605
+ },
+ "MDDADOL_GROSOR": {
+  "partial_rho": 0.2081491805375293,
+  "p_variogram_MDDresid": 0.18468153184681532,
+  "p_variogram_indexresid": 0.04889511048895111,
+  "p_spin_indexresid": 0.1521847815218478,
+  "p_spin_original": 0.19608039196080393,
+  "q_variogram_MDDresid": 0.24624204246242043,
+  "q_variogram_indexresid": 0.06519348065193481,
+  "q_spin_indexresid": 0.2029130420291304,
+  "q_spin_original": 0.26144052261440526
+ },
+ "MDD_AREA": {
+  "partial_rho": -0.052822238017404016,
+  "p_variogram_MDDresid": 0.7579242075792421,
+  "p_variogram_indexresid": 0.6163383661633837,
+  "p_spin_indexresid": 0.6993300669933007,
+  "p_spin_original": 0.7424257574242575,
+  "q_variogram_MDDresid": 0.7579242075792421,
+  "q_variogram_indexresid": 0.6163383661633837,
+  "q_spin_indexresid": 0.6993300669933007,
+  "q_spin_original": 0.7424257574242575
+ }
+}
