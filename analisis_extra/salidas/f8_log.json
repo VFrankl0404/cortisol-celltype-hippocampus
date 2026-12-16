@@ -1,0 +1,37 @@
+{
+ "Figure1": {
+  "width_mm": 190.0,
+  "height_mm": 215.0,
+  "dpi": 600
+ },
+ "Figure2": {
+  "width_mm": 114.6,
+  "height_mm": 156.2,
+  "dpi": 600
+ },
+ "FigureS1": {
+  "width_mm": 146.0,
+  "height_mm": 192.6,
+  "dpi": 600
+ },
+ "Figure3": {
+  "width_mm": 190.0,
+  "height_mm": 74.0,
+  "dpi": 600
+ },
+ "Figure4": {
+  "width_mm": 190.0,
+  "height_mm": 140.0,
+  "dpi": 600
+ },
+ "FigureS3": {
+  "width_mm": 90.0,
+  "height_mm": 82.0,
+  "dpi": 600
+ },
+ "FigureS2": {
+  "width_mm": 165.0,
+  "height_mm": 100.0,
+  "dpi": 600
+ }
+}
