@@ -2,7 +2,7 @@
 
 Code and derived results for the manuscript:
 
-> Virto-Farfán CH, Váscones-Román FF, Virto Concha CA, Tafet GE. Cell-Type Distribution of Cortisol-Response Genes in the Human Brain: Higher FKBP5 in Dentate Granule Cells and Lower FKBP5 in Interneurons.
+> Virto-Farfán CH, Váscones-Román FF, Tafet GE. Cell-Type Distribution of Cortisol-Response Genes in the Human Brain: Higher FKBP5 in Dentate Granule Cells and Lower FKBP5 in Interneurons.
 
 **Status:** Manuscript submitted to *Biological Psychiatry*; under review. The article reference and the Zenodo DOI will be added on publication.
 
